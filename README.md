@@ -30,6 +30,12 @@ A diagnostic and repair utility for ShadowMount+ on PlayStation 5.
 
 [View Repository](https://github.com/roughzzero/ShadowMount-Doctor)
 
+### PadChat
+
+A PlayStation-focused but Unofficial Discord application.
+
+[View Repository](https://github.com/roughzzero/PadChat)
+
 ## Tech & Tools
 
 <p align="center">
